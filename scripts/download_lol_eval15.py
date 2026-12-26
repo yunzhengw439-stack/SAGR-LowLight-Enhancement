@@ -1,7 +1,7 @@
 """
 Download the official LOL-v1 eval15 benchmark split (15 low/normal-light real-world image pairs)
-using HTTP Range requests against the Hugging Face mirror of the LOL dataset:
-https://huggingface.co/datasets/geekyrakshit/LoL-Dataset
+using HTTP Range requests against the publicly accessible HF-Mirror of the LOL dataset:
+https://hf-mirror.com/datasets/geekyrakshit/LoL-Dataset
 
 Original Dataset Citation:
 Wei C, Wang W, Yang W, Liu J. Deep Retinex Decomposition for Low-Light Enhancement[C]//BMVC, 2018.
@@ -16,7 +16,7 @@ import sys
 import zipfile
 from pathlib import Path
 
-URL = "https://huggingface.co/datasets/geekyrakshit/LoL-Dataset/resolve/main/lol_dataset.zip"
+URL = "https://hf-mirror.com/datasets/geekyrakshit/LoL-Dataset/resolve/main/lol_dataset.zip"
 
 
 def curl_head_size(url: str) -> int:
