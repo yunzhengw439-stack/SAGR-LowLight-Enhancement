@@ -15,9 +15,8 @@
 
 实验使用低光照图像增强常用真实配对基准数据集 **LOL-v1（LOw-Light Dataset）** 的官方测试集 `eval15`（共 15 对真实室内外弱光/正常光图像，分辨率 600×400）：
 
-- 论文与项目主页（Wei et al., BMVC 2018）：https://daooshee.github.io/BMVC2018website/
-- Hugging Face 公开镜像：https://huggingface.co/datasets/geekyrakshit/LoL-Dataset
-- Kaggle 公开镜像：https://www.kaggle.com/datasets/soumikrakshit/lol-dataset
+- 论文与官方项目主页（Wei et al., BMVC 2018）：https://daooshee.github.io/BMVC2018website/
+- 公开数据集镜像（国内可直连）：https://hf-mirror.com/datasets/geekyrakshit/LoL-Dataset
 
 运行内置下载脚本可仅拉取 `eval15` 测试集（约 10 MB）：
 
@@ -83,5 +82,5 @@ python scripts/generate_figures.py
 ## 参考与致谢
 
 本项目核心代码均基于公开文献公式独立编写。基线算法 LIME 的模型形式与参数设定参考了以下文献与开源实现思路：
-- Guo X, Li Y, Ling H. *LIME: Low-Light Image Enhancement via Illumination Map Estimation*, IEEE TIP, 2017 (`https://sites.google.com/view/xjguo/lime`)
+- Guo X, Li Y, Ling H. *LIME: Low-Light Image Enhancement via Illumination Map Estimation*, IEEE TIP, 2017 (`https://arxiv.org/abs/1605.05034`)
 - Python 稀疏求解参考：`https://github.com/pvnieo/Low-light-Image-Enhancement`、`https://github.com/wiitt/Python-LIME`
